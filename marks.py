@@ -1,8 +1,9 @@
 # Part 1: input
 name = input("Your name: ")
 marks = []
-for i in range(1, 6):
-    marks.append(float(input(f"Marks for subject {i} (out of 100): ")))
+subjects = ["Tamil", "English", "Maths", "Science", "Social"]
+for subject in subjects:
+    marks.append(float(input(f"Marks for {subject} (out of 100): ")))
 # Part 2: calculation
 total = sum(marks)
 average = total / 5
