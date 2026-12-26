@@ -14,7 +14,7 @@ elif average >= 75:
 elif average >= 50:
     grade = "B"
 else:
-    grade = "Fail"
+    grade = "F"
 # Part 3: result
 print("Name:", name)
 print("Total:", total)
